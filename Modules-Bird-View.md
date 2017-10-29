@@ -1,6 +1,6 @@
 # The Bird View for Modules and their relationship to each other
 This is the order for modules and their dependencies:
-1. vaseline-basics-parent (Basic classes needed for the framework)
+1. vaseline-basics-parent (basic modules)
 2. vaseline-data-parent (data-related modules i.e. dao implementation)
 3. vaseline-business-parent (business layer base modules)
 4. vaseline-service-parent (service layer base modules)
